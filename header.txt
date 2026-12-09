@@ -1,0 +1,11 @@
+Return-Path: <security@kopisenja-support.example>
+Received: from mx.kopisenja.example (mx.kopisenja.example [192.0.2.10])
+by mail.kopisenja.example with ESMTP id 4F2A1; Mon, 30 Nov 2026 21:15:09 +0700
+Received: from smtp-relay.bulkmail.example (smtp-relay.bulkmail.example [198.51.100.77])
+by mx.kopisenja.example with ESMTPS id 9C3B2; Mon, 30 Nov 2026 14:15:06 +0000
+Received: from [10.8.0.14] (unknown [198.51.100.23])
+by smtp-relay.bulkmail.example with ESMTPSA id 77D10; Mon, 30 Nov 2026 16:15:01 +0200
+From: "Tim Keamanan Kopi Senja" <security@kopisenja-support.example>
+To: admin@kopisenja.example
+Subject: [PENTING] Verifikasi ulang akun admin Anda
+Date: Mon, 30 Nov 2026 16:14:58 +0200

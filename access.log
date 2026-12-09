@@ -1,0 +1,8 @@
+203.0.113.45 - - [01/Dec/2026:10:02:11 +0000] "GET /admin/logout HTTP/1.1" 302 0 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+203.0.113.88 - - [01/Dec/2026:15:20:37 +0000] "GET /produk/arabika-gayo HTTP/1.1" 200 18233 "-" "Mozilla/5.0 (Linux; Android 14)"
+198.51.100.23 - - [01/Dec/2026:17:05:12 +0000] "GET /admin/login HTTP/1.1" 200 3120 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.23 - - [01/Dec/2026:17:05:48 +0000] "POST /admin/login HTTP/1.1" 302 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.23 - - [01/Dec/2026:17:06:02 +0000] "GET /admin/dashboard HTTP/1.1" 200 25410 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.23 - - [01/Dec/2026:17:12:40 +0000] "GET /admin/customers/export?format=csv HTTP/1.1" 200 482113 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.23 - - [01/Dec/2026:17:18:03 +0000] "POST /admin/orders/7781/refund HTTP/1.1" 200 88 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.23 - - [01/Dec/2026:17:19:30 +0000] "GET /admin/logout HTTP/1.1" 302 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
